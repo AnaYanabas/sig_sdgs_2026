@@ -1,0 +1,1 @@
+var json_Entradadoparque_4 = {"type":"FeatureCollection","name":"Entradadoparque_4","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"xy_coordinate_resolution":1e-08,"features":[{"type":"Feature","properties":{"Local":"Entrada do parque"},"geometry":{"type":"Point","coordinates":[-49.25658889,-25.48319158]}}]}

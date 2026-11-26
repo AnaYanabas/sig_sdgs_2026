@@ -1,0 +1,1 @@
+var json_Barreira_2 = {"type":"FeatureCollection","name":"Barreira_2","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"xy_coordinate_resolution":1e-08,"features":[{"type":"Feature","properties":{},"geometry":{"type":"LineString","coordinates":[[-49.25255888,-25.48675475],[-49.2526894,-25.47772847]]}}]}
