@@ -1,6 +1,6 @@
 # Trabalhos finais de SIG e ODS | UFPR 2026
 
-Disciplina de SIG / Análises Espaciais · Engenharia Cartográfica e de Agrimensura
+Disciplina de SIG / Análises Espaciais · Engenharia Cartográfica e de Agrimensura / PPGs em Planejamento Urbano e Ciências Geodésicas
 
 Neste repositório estão os trabalhos finais que usam análises espaciais para investigar questões relacionadas aos Objetivos de Desenvolvimento Sustentável (ODS).
 
